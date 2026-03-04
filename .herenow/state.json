@@ -1,0 +1,13 @@
+{
+  "publishes": {
+    "lunar-meadow-brgx": {
+      "siteUrl": "https://lunar-meadow-brgx.here.now/",
+      "claimToken": "2b34507663d5ec6b18fbd50cdef5823f60a4abc116bbc26bef04eda09cf006da",
+      "claimUrl": "https://here.now/claim?slug=lunar-meadow-brgx&token=2b34507663d5ec6b18fbd50cdef5823f60a4abc116bbc26bef04eda09cf006da",
+      "expiresAt": "2026-03-05T18:32:21.531Z"
+    },
+    "hearty-lodge-aetp": {
+      "siteUrl": "https://hearty-lodge-aetp.here.now/"
+    }
+  }
+}
